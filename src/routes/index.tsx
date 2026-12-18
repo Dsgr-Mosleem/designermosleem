@@ -3,7 +3,7 @@ import { WA_URL, WA_DISPLAY } from "@/lib/whatsapp";
 import { createFileRoute } from "@tanstack/react-router";
 import { PricingSection, CustomSection, TermsSection, FAQSection } from "@/components/pricing-sections";
 import heroBg from "@/assets/hero-bg.jpg.asset.json";
-import mosleemLogo from "@/assets/mosleem-logo-blue.jpeg.asset.json";
+import demosleLogo from "@/assets/demosle-studio-logo.jpg.asset.json";
 import p1 from "@/assets/portfolio/09-31.21.jpeg.asset.json";
 import p2 from "@/assets/portfolio/09-31.21_1.jpeg.asset.json";
 import p3 from "@/assets/portfolio/09-31.22.jpeg.asset.json";
@@ -130,14 +130,14 @@ function NavBar() {
         <a
           href="#beranda"
           onClick={(e) => handleClick(e, "beranda")}
-          className="flex min-w-0 items-center gap-2"
+          aria-label="Demosle Studio Creative — Beranda"
+          className="flex min-w-0 items-center"
         >
-          <div className="w-9 h-9 shrink-0 rounded-lg overflow-hidden grid place-items-center glow-brand-soft">
-            <img src={assetUrl(mosleemLogo)} alt="Designer Mosleem logo" className="w-full h-full object-cover" />
-          </div>
-          <span className="text-display text-base sm:text-lg tracking-wide leading-[1.05]">
-            DESIGNER <span className="text-brand-bright">MOSLEEM</span>
-          </span>
+          <img
+            src={assetUrl(demosleLogo)}
+            alt="Demosle Studio Creative"
+            className="h-10 w-[120px] shrink-0 rounded-md bg-white object-contain shadow-sm sm:h-11 sm:w-[132px] md:w-[148px]"
+          />
         </a>
         <nav className="hidden md:flex items-center gap-8">
           {links.map((l) => (
@@ -532,14 +532,11 @@ function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-brand-bright/20">
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-lg overflow-hidden grid place-items-center">
-                <img src={assetUrl(mosleemLogo)} alt="Designer Mosleem logo" className="w-full h-full object-cover" />
-              </div>
-              <span className="text-display text-lg">
-                DESIGNER <span className="text-brand-bright">MOSLEEM</span>
-              </span>
-            </div>
+            <img
+              src={assetUrl(demosleLogo)}
+              alt="Demosle Studio Creative"
+              className="mb-4 h-16 w-48 rounded-md bg-white object-contain shadow-sm"
+            />
             <p className="text-sm text-body leading-relaxed">
               Jasa desain grafis profesional untuk bisnis,
               komunitas, dan acara Anda.
