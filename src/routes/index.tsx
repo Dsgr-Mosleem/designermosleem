@@ -3,7 +3,7 @@ import { WA_URL, WA_DISPLAY } from "@/lib/whatsapp";
 import { createFileRoute } from "@tanstack/react-router";
 import { PricingSection, CustomSection, TermsSection, FAQSection } from "@/components/pricing-sections";
 import heroBg from "@/assets/hero-bg.jpg.asset.json";
-import demosleLogo from "@/assets/demosle-studio-logo.jpg.asset.json";
+import demosleLogo from "@/assets/demosle-studio-white.png.asset.json";
 import p1 from "@/assets/portfolio/09-31.21.jpeg.asset.json";
 import p2 from "@/assets/portfolio/09-31.21_1.jpeg.asset.json";
 import p3 from "@/assets/portfolio/09-31.22.jpeg.asset.json";
@@ -135,8 +135,8 @@ function NavBar() {
         >
           <img
             src={assetUrl(demosleLogo)}
-            alt="Demosle Studio Creative"
-            className="h-10 w-[120px] shrink-0 rounded-md bg-white object-contain shadow-sm sm:h-11 sm:w-[132px] md:w-[148px]"
+            alt="Demosle Studio Creative logo"
+            className="h-10 w-[120px] shrink-0 object-contain sm:h-11 sm:w-[132px] md:w-[148px]"
           />
         </a>
         <nav className="hidden md:flex items-center gap-8">
@@ -534,8 +534,8 @@ function Footer() {
           <div>
             <img
               src={assetUrl(demosleLogo)}
-              alt="Demosle Studio Creative"
-              className="mb-4 h-16 w-48 rounded-md bg-white object-contain shadow-sm"
+              alt="Demosle Studio Creative logo"
+              className="mb-4 h-16 w-48 object-contain"
             />
             <p className="text-sm text-body leading-relaxed">
               Jasa desain grafis profesional untuk bisnis,
