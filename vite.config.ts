@@ -9,7 +9,7 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 // GitHub Pages project-page build: `GITHUB_PAGES=true bun run build`
 // (set by .github/workflows/deploy.yml). Lovable/Cloud builds stay untouched.
 const isGithubPages = process.env["GITHUB_PAGES"] === "true";
-const basePath = isGithubPages ? (process.env["BASE_PATH"] ?? "/designermosleem/") : "/";
+const basePath = isGithubPages ? (process.env["BASE_PATH"] ?? "/") : "/";
 
 export default defineConfig({
   vite: {
