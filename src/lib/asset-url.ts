@@ -14,7 +14,7 @@ export function assetUrl(asset: AssetPointer | string): string {
 
   // Aset CDN Lovable: selalu absolut ke origin Lovable saat base bukan "/".
   if (url.startsWith("/__l5e/")) {
-    return base === "/" ? url : `${CDN_ORIGIN}${url}`;
+    return base `${CDN_ORIGIN}${url}`;
   }
 
   // File statis biasa (public/): ikuti base path.
